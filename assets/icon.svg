@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#FFF6EA"/>
+  <path fill="#E8875A" d="M512 150c0 0-52-78-156-60-112 20-146 150-92 240 48 80 160 150 248 250 88-100 200-170 248-250 54-90 20-220-92-240-104-18-156 60-156 60z"/>
+  <rect x="286" y="690" width="200" height="160" rx="80" fill="#FFD3E6" stroke="#3B2A22" stroke-width="16"/>
+  <rect x="538" y="710" width="200" height="160" rx="80" fill="#CFE0FF" stroke="#3B2A22" stroke-width="16"/>
+  <clipPath id="left-head"><circle cx="386" cy="620" r="102"/></clipPath>
+  <clipPath id="right-head"><circle cx="638" cy="640" r="102"/></clipPath>
+  <circle cx="386" cy="620" r="108" fill="#FFE0C8"/>
+  <circle cx="638" cy="640" r="108" fill="#FFD8C2"/>
+  <g clip-path="url(#left-head)">
+    <rect x="270" y="500" width="240" height="130" fill="#3B2A22"/>
+  </g>
+  <g clip-path="url(#right-head)">
+    <path d="M530 560c30-90 200-70 220 20v80H530z" fill="#3B2A22"/>
+  </g>
+  <circle cx="386" cy="620" r="108" fill="none" stroke="#3B2A22" stroke-width="16"/>
+  <circle cx="638" cy="640" r="108" fill="none" stroke="#3B2A22" stroke-width="16"/>
+</svg>
